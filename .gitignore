@@ -34,6 +34,16 @@ Thumbs.db
 *.sqlite
 langgraph.db
 
+# ChromaDB — vector store data, machine-specific
+chroma_db/
+
+# Gmail OAuth tokens — sensitive, never commit
+token.json
+credentials.json
+
+# HuggingFace model cache
+.cache/
+
 # Logs
 *.log
 logs/

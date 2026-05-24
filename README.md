@@ -11,6 +11,7 @@ LangGraph models agents as directed graphs — nodes are actions, edges are tran
 | Agent | Description | Status |
 |---|---|---|
 | [mailwatch](./agents/mailwatch/) | Monitors your inbox twice daily, classifies emails, generates a report, drafts replies, and waits for your approval before sending | Complete |
+| [rag-chatbot](./agents/rag_chatbot/) | Deploy a knowledge-base chatbot for any company — ingest documents, answer questions grounded in your content, cite sources | Complete |
 
 ## Repository Structure
 
@@ -84,7 +85,9 @@ See each agent's own `README.md` for agent-specific setup and usage.
 
 - [x] Repo architecture and documentation
 - [x] `shared/llm.py` — LLM factory (Groq)
+- [x] `shared/embeddings.py` — embedding factory (HuggingFace)
 - [x] `mailwatch` — email monitoring and reply agent
+- [x] `rag-chatbot` — multi-company RAG chatbot with REST API
 - [ ] `mailwatch` — scheduler (twice-daily cron)
 - [ ] `calendar-sync` — meeting scheduling agent
 
